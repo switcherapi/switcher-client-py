@@ -7,7 +7,7 @@ name = "switcher-client"
 description = "Switcher Client SDK for Python"
 dynamic = ["version", "readme"]
 dependencies = [
-	"httpx[http2]>=0.28.1",
+	"httpx[http2]>=0.29.0",
 	"typing_extensions>=4.0; python_version <= '3.12'",
 ]
 authors = [
