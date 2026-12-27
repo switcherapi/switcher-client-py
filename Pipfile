@@ -14,5 +14,5 @@ pylint = "==4.2.1"
 pytest = "==9.2.0"
 pytest-cov = "==7.1.0"
 pytest-httpx = "==1.0.0"
-python-dotenv = "==1.2.4"
+python-dotenv = "==1.2.5"
 switcher-client = {file = ".", editable = true}
